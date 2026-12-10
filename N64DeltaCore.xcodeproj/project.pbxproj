@@ -9,7 +9,6 @@
 /* Begin PBXBuildFile section */
 		BF0D528C224D63DB0096DF50 /* INSTALL in Resources */ = {isa = PBXBuildFile; fileRef = BF0D5266224D63DB0096DF50 /* INSTALL */; };
 		BF0D528D224D63DB0096DF50 /* LICENSES in Resources */ = {isa = PBXBuildFile; fileRef = BF0D5267224D63DB0096DF50 /* LICENSES */; };
-		BF0D528F224D63DC0096DF50 /* mupen64plus-rsp-hle.vcxproj in Resources */ = {isa = PBXBuildFile; fileRef = BF0D526C224D63DB0096DF50 /* mupen64plus-rsp-hle.vcxproj */; };
 		BF0D5290224D63DC0096DF50 /* RELEASE in Resources */ = {isa = PBXBuildFile; fileRef = BF0D526D224D63DB0096DF50 /* RELEASE */; };
 		BF0D5291224D63DC0096DF50 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = BF0D526E224D63DB0096DF50 /* .gitignore */; };
 		BF0D5292224D63DC0096DF50 /* .gitattributes in Resources */ = {isa = PBXBuildFile; fileRef = BF0D526F224D63DB0096DF50 /* .gitattributes */; };
@@ -32,6 +31,7 @@
 		BF0D52B2224D64420096DF50 /* audio.c in Sources */ = {isa = PBXBuildFile; fileRef = BF0D528B224D63DB0096DF50 /* audio.c */; };
 		BF0D52B3224D64420096DF50 /* cicx105.c in Sources */ = {isa = PBXBuildFile; fileRef = BF0D5280224D63DB0096DF50 /* cicx105.c */; };
 		BF0D52B4224D64420096DF50 /* hle.c in Sources */ = {isa = PBXBuildFile; fileRef = BF0D5278224D63DB0096DF50 /* hle.c */; };
+		BF0D5300224D64420096DF51 /* hvqm.c in Sources */ = {isa = PBXBuildFile; fileRef = BF0D5301224D63DB0096DF51 /* hvqm.c */; };
 		BF0D52B5224D64420096DF50 /* jpeg.c in Sources */ = {isa = PBXBuildFile; fileRef = BF0D5273224D63DB0096DF50 /* jpeg.c */; };
 		BF0D52B6224D64420096DF50 /* memory.c in Sources */ = {isa = PBXBuildFile; fileRef = BF0D5274224D63DB0096DF50 /* memory.c */; };
 		BF0D52B7224D64420096DF50 /* mp3.c in Sources */ = {isa = PBXBuildFile; fileRef = BF0D5289224D63DB0096DF50 /* mp3.c */; };
@@ -572,7 +572,6 @@
 		BF0D5266224D63DB0096DF50 /* INSTALL */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = INSTALL; sourceTree = "<group>"; };
 		BF0D5267224D63DB0096DF50 /* LICENSES */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSES; sourceTree = "<group>"; };
 		BF0D526A224D63DB0096DF50 /* Makefile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.make; path = Makefile; sourceTree = "<group>"; };
-		BF0D526C224D63DB0096DF50 /* mupen64plus-rsp-hle.vcxproj */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = "mupen64plus-rsp-hle.vcxproj"; sourceTree = "<group>"; };
 		BF0D526D224D63DB0096DF50 /* RELEASE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = RELEASE; sourceTree = "<group>"; };
 		BF0D526E224D63DB0096DF50 /* .gitignore */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		BF0D526F224D63DB0096DF50 /* .gitattributes */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitattributes; sourceTree = "<group>"; };
@@ -584,6 +583,7 @@
 		BF0D5276224D63DB0096DF50 /* arithmetics.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = arithmetics.h; sourceTree = "<group>"; };
 		BF0D5277224D63DB0096DF50 /* hle_external.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hle_external.h; sourceTree = "<group>"; };
 		BF0D5278224D63DB0096DF50 /* hle.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = hle.c; sourceTree = "<group>"; };
+		BF0D5301224D63DB0096DF51 /* hvqm.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = hvqm.c; sourceTree = "<group>"; };
 		BF0D5279224D63DB0096DF50 /* osal_dynamiclib.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = osal_dynamiclib.h; sourceTree = "<group>"; };
 		BF0D527A224D63DB0096DF50 /* re2.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = re2.c; sourceTree = "<group>"; };
 		BF0D527B224D63DB0096DF50 /* hle_internal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hle_internal.h; sourceTree = "<group>"; };
@@ -1491,7 +1491,6 @@
 		BF0D526B224D63DB0096DF50 /* VisualStudio2013 */ = {
 			isa = PBXGroup;
 			children = (
-				BF0D526C224D63DB0096DF50 /* mupen64plus-rsp-hle.vcxproj */,
 			);
 			path = VisualStudio2013;
 			sourceTree = "<group>";
@@ -1512,6 +1511,7 @@
 				BF0D5277224D63DB0096DF50 /* hle_external.h */,
 				BF0D527B224D63DB0096DF50 /* hle_internal.h */,
 				BF0D5278224D63DB0096DF50 /* hle.c */,
+				BF0D5301224D63DB0096DF51 /* hvqm.c */,
 				BF0D5287224D63DB0096DF50 /* hle.h */,
 				BF0D5273224D63DB0096DF50 /* jpeg.c */,
 				BF0D5274224D63DB0096DF50 /* memory.c */,
@@ -3728,7 +3728,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				BF0D5290224D63DC0096DF50 /* RELEASE in Resources */,
-				BF0D528F224D63DC0096DF50 /* mupen64plus-rsp-hle.vcxproj in Resources */,
 				BF0D52A4224D63DC0096DF50 /* rsp_api_export.ver in Resources */,
 				BF0D5293224D63DC0096DF50 /* .travis.yml in Resources */,
 				BF0D5292224D63DC0096DF50 /* .gitattributes in Resources */,
@@ -4000,6 +3999,7 @@
 				BF0D52BA224D64420096DF50 /* plugin.c in Sources */,
 				BF0D52B1224D64420096DF50 /* alist.c in Sources */,
 				BF0D52B4224D64420096DF50 /* hle.c in Sources */,
+				BF0D5300224D64420096DF51 /* hvqm.c in Sources */,
 				BF0D52AE224D64420096DF50 /* alist_audio.c in Sources */,
 				BF0D52B8224D64420096DF50 /* musyx.c in Sources */,
 				BF0D52B6224D64420096DF50 /* memory.c in Sources */,
